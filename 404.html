@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting — BAHR-AI</title>
+    <script>
+      (function () {
+        var base = "/bahr-ai/";
+        var l = window.location;
+        var full = l.pathname + l.search + l.hash;
+        sessionStorage.setItem("bahr_ai_spa_redirect", full);
+        l.replace(l.protocol + "//" + l.host + base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
